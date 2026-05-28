@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/skillSignature.Api/">
+    <Project Path="skillSignature.Api/skillSignature.Api.csproj" />
+  </Folder>
+  <Folder Name="/skillSignature.Application/">
+    <Project Path="skillSignature.Application/skillSignature.Application.csproj" />
+  </Folder>
+  <Folder Name="/skillSignature.Domain/">
+    <Project Path="skillSignature.Domain/skillSignature.Domain.csproj" />
+  </Folder>
+  <Folder Name="/skillSignature.Infrastructure/">
+    <Project Path="skillSignature.Infrastructure/skillSignature.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+</Solution>

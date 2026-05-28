@@ -1,0 +1,82 @@
+# ── Build outputs ──────────────────────────────────────────────────────────────
+bin/
+obj/
+out/
+publish/
+appsettings.json
+appsettings.json*
+# ── Visual Studio ──────────────────────────────────────────────────────────────
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+.vscode/
+appsettings.json
+appsettings.*.json
+.env
+# ── .NET ──────────────────────────────────────────────────────────────────────
+*.dll
+*.exe
+*.pdb
+*.cache
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+_UpgradeReport_Files/
+
+# ── Secrets & Config — NEVER commit these ─────────────────────────────────────
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Staging.json
+appsettings.Local.json
+*.env
+.env
+.env.local
+.env.development
+.env.production
+secrets.json
+launchSettings.json
+
+# ── User Secrets ───────────────────────────────────────────────────────────────
+**/Properties/launchSettings.json
+
+# ── Entity Framework migrations (optional — remove if you want to track these) ─
+# migrations/
+
+# ── Test results ───────────────────────────────────────────────────────────────
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+# ── NuGet ─────────────────────────────────────────────────────────────────────
+*.nuget/
+packages/
+nuget.config
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+Logs/
+appsettings.Development.json
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+.dockerignore
+
+# ── Rider / JetBrains ─────────────────────────────────────────────────────────
+.idea/
+*.sln.iml
+
+# ── Azure ─────────────────────────────────────────────────────────────────────
+.azure/
+*.PublishSettings
+*.azurePubxml
